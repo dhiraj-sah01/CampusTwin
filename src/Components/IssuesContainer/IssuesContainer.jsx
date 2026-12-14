@@ -20,7 +20,7 @@ function IssuesContainer({ showDetails, setShowDetails, setIssueSI }) {
       const { data, error } = await supabase
         .from("issues")
         .select("*")
-        .eq("email", user?.email)
+        // .eq("email", user?.email)
         .eq("status", "In Process");
 
       if (error) return;
@@ -32,7 +32,7 @@ function IssuesContainer({ showDetails, setShowDetails, setIssueSI }) {
       const { data, error } = await supabase
         .from("issues")
         .select("*")
-        .eq("email", user?.email)
+        // .eq("email", user?.email)
         .eq("status", "Completed");
 
       if (error) return;
