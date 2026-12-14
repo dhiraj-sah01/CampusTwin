@@ -27,7 +27,7 @@ function GetUserType() {
     if(user.email.endsWith("@gmail.com")){ //mail check for users
       return "user";
     }
-    else if(user.email.endsWith("24052681@gmail.com")){//mail check for admins
+    else if(user.email.endsWith("24052681@kiit.ac.in")){//mail check for admins
       return "admin";
     }
     else if(user.email.endsWith("dhirajsah11578@gmail.com")){//mail check for technicians
