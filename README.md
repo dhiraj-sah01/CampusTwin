@@ -1,70 +1,203 @@
-# CampusTwin - Maintenance
+# 🏫 CampusTwin – Maintenance Management System
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+**A Web-Based Campus Visualization and Maintenance Management System**
 
-## Available Scripts
+CampusTwin is an interactive web-based platform designed to simplify campus navigation, building visualization, classroom inspection, and infrastructure maintenance management. It combines interactive maps, 2D building blueprints, and 3D classroom models to create a digital representation of campus infrastructure.
 
-In the project directory, you can run:
+The platform provides role-based interfaces for students/users, administrators, and maintenance technicians, enabling better visualization and coordination of campus maintenance activities.
 
-### `npm start`
+---
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## ✨ Key Features
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### 🗺️ Interactive Campus Navigation
+- Interactive campus map using React Leaflet.
+- Campus selection and location-based navigation.
+- Visual representation of campus buildings and blocks.
+- Map integration with OpenStreetMap and Esri Satellite imagery.
 
-### `npm test`
+### 📐 2D Building Blueprint
+- Interactive SVG-based building blueprints.
+- Select individual classrooms directly from the blueprint.
+- Navigate between campus, buildings, blocks, and classrooms.
+- Structured visualization of classroom layouts.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### 🧊 3D Classroom Visualization
+- Interactive 3D classroom models.
+- Built using Three.js and React Three Fiber.
+- GLB/glTF model support.
+- Rotate, zoom, and inspect classroom structures.
+- Reusable 3D models for identical classroom layouts.
 
-### `npm run build`
+### 🔧 Maintenance Management
+- Maintenance issue visualization.
+- Display issue details, including location, priority, description, and status.
+- Administrator interface for monitoring maintenance issues.
+- Technician interface for viewing assigned maintenance tasks.
+- Maintenance status tracking.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### 🔐 Authentication & Role-Based Access
+- Google authentication using Firebase Authentication.
+- Institutional email-based access control.
+- Role-specific interfaces for users, administrators, and technicians.
+- Protected application routes.
+- Secure sign-out functionality.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+---
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 🛠️ Technology Stack
 
-### `npm run eject`
+| Category | Technologies |
+|---|---|
+| Frontend | React.js, JavaScript, HTML5, CSS3 |
+| Routing | React Router |
+| Mapping | React Leaflet, Leaflet |
+| Map Services | OpenStreetMap, Esri Satellite |
+| 3D Visualization | Three.js, React Three Fiber, React Drei |
+| 3D Modeling | Blender, GLB/glTF |
+| Authentication | Firebase Authentication |
+| Backend | Node.js, Express.js |
+| Database | Supabase PostgreSQL |
+| API | Supabase REST API |
+| Deployment | Vercel |
+| Version Control | Git, GitHub |
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+---
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## ⚙️ How It Works
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+The application follows a structured navigation workflow:
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+1. **Authentication:** Users sign in through the configured Google authentication system.
+2. **Role Identification:** The application determines the user's access role.
+3. **Campus Selection:** Users select the available campus.
+4. **Block Selection:** Users navigate through the campus map and select a building block.
+5. **Blueprint Visualization:** The corresponding 2D building blueprint is displayed.
+6. **Classroom Selection:** Users select a classroom from the interactive blueprint.
+7. **3D Inspection:** The selected classroom's 3D model is loaded for interactive inspection.
+8. **Maintenance Management:** Users can access the relevant maintenance functionality according to their assigned role.
 
-## Learn More
+---
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## 👥 User Roles
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+| Role | Responsibilities |
+|---|---|
+| User | Campus navigation, blueprint viewing, classroom selection, and 3D inspection. |
+| Administrator | View maintenance issues, monitor their status, and access technician information. |
+| Technician | View assigned maintenance issues, inspect issue details, and update maintenance status. |
+| System Maintainer | Maintain application code, configurations, database integration, and 3D assets. |
 
-### Code Splitting
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## 🚀 Getting Started
 
-### Analyzing the Bundle Size
+Follow these instructions to run the project locally.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+### Prerequisites
 
-### Making a Progressive Web App
+Make sure you have installed:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+- [Node.js](https://nodejs.org/)
+- npm (Node Package Manager)
+- Git
+- A modern web browser with WebGL support
 
-### Advanced Configuration
+### 1. Clone the Repository
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+```bash
+git clone YOUR_REPOSITORY_URL
+```
 
-### Deployment
+### 2. Navigate to the Project Directory
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+```bash
+cd campus-twin
+```
 
-### `npm run build` fails to minify
+### 3. Install Dependencies
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+```bash
+npm install
+```
+
+### 4. Configure Environment Variables
+
+Create a `.env` file in the project root directory and provide the required configuration values.
+
+Example:
+
+```env
+REACT_APP_FIREBASE_API_KEY=your_firebase_api_key
+REACT_APP_FIREBASE_AUTH_DOMAIN=your_firebase_auth_domain
+
+REACT_APP_SUPABASE_URL=your_supabase_url
+REACT_APP_SUPABASE_ANON_KEY=your_supabase_anon_key
+```
+
+**Note:** Use the exact environment variable names referenced in the project's source code. Additional configuration may be required depending on the enabled services.
+
+Never commit private credentials or secret keys to GitHub.
+
+### 5. Start the Development Server
+
+```bash
+npm start
+```
+
+The application will generally be available at:
+
+```text
+http://localhost:3000
+```
+
+---
+
+## 📁 Project Modules
+
+The application is organized around the following major modules:
+
+- **Authentication Module:** Handles Google sign-in, authentication state, and protected routes.
+- **Campus Navigation Module:** Manages campus selection and interactive map visualization.
+- **Blueprint Module:** Displays building layouts and handles classroom selection.
+- **3D Visualization Module:** Loads and renders interactive classroom models.
+- **Maintenance Module:** Handles maintenance issue information and role-specific interfaces.
+- **Backend & Database Module:** Supports building data retrieval and maintenance-related data management.
+
+---
+
+## 🔒 Security
+
+- Firebase Authentication handles user authentication.
+- Protected routes restrict access to authenticated users.
+- Role-based logic controls access to application interfaces.
+- Environment variables are used for service configuration.
+- Database access should follow the configured Supabase security policies.
+
+---
+
+## 📌 Project Scope
+
+CampusTwin is developed as a prototype for campus visualization and maintenance management.
+
+The current project focuses on configured campus and building data, interactive campus navigation, classroom visualization, and role-based maintenance interfaces.
+
+The architecture is designed to support future expansion, including additional campuses, buildings, classrooms, 3D assets, and maintenance workflows.
+
+---
+
+## 📚 References & Documentation
+
+- [React Documentation](https://react.dev/)
+- [Firebase Authentication](https://firebase.google.com/docs/auth)
+- [Three.js Documentation](https://threejs.org/docs/)
+- [React Three Fiber](https://r3f.docs.pmnd.rs/)
+- [React Leaflet](https://react-leaflet.js.org/)
+- [Leaflet Documentation](https://leafletjs.com/reference.html)
+- [Supabase Documentation](https://supabase.com/docs)
+- [OpenStreetMap](https://www.openstreetmap.org/)
+- [Vercel Documentation](https://vercel.com/docs)
+
+---
+
+**CampusTwin – Visualizing Campus Infrastructure, Simplifying Maintenance.**
