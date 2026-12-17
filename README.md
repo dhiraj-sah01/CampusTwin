@@ -1,4 +1,4 @@
-# 🏫 CampusTwin – Maintenance Management System
+# CampusTwin – Maintenance Management System
 
 **A Web-Based Campus Visualization and Maintenance Management System**
 
